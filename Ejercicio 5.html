@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="estilos.css">
+    <title>Ejercicios</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="Ejercicio 1 y 2.html">Ejercicio 1 y 2</a></li>
+                <li><a href="Ejercicio 3.html"> Ejercicio 3 </a></li>
+                <li><a href="Ejercicio 4.html">Ejercicio 4</a></li>
+                <li><a href="Ejercicio 5.html">Ejercicio 5 </a></li>
+                <li><a href="Ejercicio 6.html">Ejercicio 6 </a></li>
+
+            </ul>
+        </nav>
+       
+    </header>
+       <div class="contenedor">
+
+   <h1>Ejercicio 5</h1>
+
+    <p id="resultado"></p>
+
+
+    <script>
+
+        // peso del usuario
+        let peso = prompt("Ingrese su peso en kg:");
+
+        // estatura del usuario
+        let estatura = prompt("Ingrese su estatura en metros:");
+
+        // Convertimos los datos a números
+        peso = Number(peso);
+        estatura = Number(estatura);
+
+        // Calculamos el ICM
+        let imc = peso / (estatura * estatura);
+
+        // Redondeamos 
+        imc = imc.toFixed(2);
+
+        // Mostramos el resultado
+        document.getElementById("resultado").innerHTML =
+            "Tu índice de masa corporal es: " + imc;
+
+
+    </script>
+</div>
+
+</body>
+
+
+
+</html>
